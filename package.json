@@ -1,0 +1,9 @@
+{
+  "name": "@clipnuke/clipnuke",
+  "version": "0.3.1",
+  "main": "src/index.js",
+  "type": "module",
+  "dependencies": {
+    "@clipnuke/license-wp-sdk": "file:../license-wp-sdk"
+  }
+}
